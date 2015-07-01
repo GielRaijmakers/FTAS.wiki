@@ -48,6 +48,14 @@ This script contains functions that arn't project specific. These are functions 
 Handeling the teststeps (clicking on an object, filling in some text, etc...). Making screenshots for testresults and logging steps. 
 
 
+## repository.sikuli
+This script contains all images for the project. 
+It doensn't matter how they are added, as long as they get logical names and not the number they get by default. 
+The name should be the same as the object for an actionword. 
+E.g. actionword ExampleLogon will have objects "username", "password", "cancel", "OK". 
+If a project is made correct all cancel and ok buttens will look the same. 
+"username" is the editbox, so, the image will be named username.png. 
+For adding to the repository, record "click("username.png")". 
 
 # Technical: Excel
 Excel is part of the total solution of the FTAS framework. With the Excel sheet a tester can create tests and export them to a txt file that can be used by Sikuli (with the framework). In VBA there are a bunch of modules, each module with its own specific function. 
