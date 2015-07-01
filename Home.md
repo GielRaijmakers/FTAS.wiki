@@ -42,6 +42,38 @@ The Sheet provides the user with a few things:
 * Creating Objects with the actionwords
 * Creating functional testscripts
 * Exporting functional testscripts to Sikuli scripts
+* Providing predefined actions (right mouse click)
+* Providing FTAS ribbon
+
+A tester can select a project. With selecting this project, all belonging actionwords are loaded into a dropdown menu in the A column. When an actionword is selected, the belonging objects are added to the sheet. 
+
+The VBA code is set up modular. Changes and alterations should not confilct in any way. Currently a accesdb is used. When you would like to use another kind of db, just change the GetRS and RunSQL. 
+-> On the backlog: generic db settings what GetRS and RunSQL will use.... 
+
+## dbmodule 
+This contains all database related functions. There are a few functions only for creating the sql string, executing an sql and getting a recordset. 
+
+## ExportTestScript 
+This module is only for exporting the created testscript into a textfile. The content of this textfile is a script that can be used in sikuli. 
+
+## importResults 
+This is an empty module, reserved to get the results after the sikuli run. 
+
+## Main 
+This module contains the function to set up the sheet. Getting the actionwords, getting the projects, getting the objects, file checker and opening the configuration form. 
+
+## Menu 
+This module is for adding the ribbon menu and the rightclick menu. 
+
+## ReadResults 
+Part of the importResults module, also empty
+
+## Repository 
+This module actually retrives the actionwords, projects and objects. This passes the results to the main module. 
+
+## StartTestInSikuli 
+Also a TODO module. I hope to figure out how to open sikuli from within the excelsheet.... 
+
 
 
 # Technical: accdb
