@@ -13,6 +13,26 @@ One script stores all generic functions to "translate" the testscript into sikul
 And one script is for the project specific scripts (like handeling certain popups). 
 <TODO>
 
+## aut.sikuli
+In this script the "appication under test" scripts are made. 
+A function in this script will look like: 
+def ExampleDef(list)
+    begin
+      wait('image.png',5)  
+      HandelTestStep(list)
+      passed = true
+    rescue
+        ErrorHandler("error", "ExampleDef")         
+        passed = false
+    ensure 
+       WriteToLog("ExampleDef",passed)  
+    end
+end
+
+The function first waits till a certain image is loaded on the screen (e.g. a label). If it is loaded, it sends a list to the generic function "HandelTestStep". The step it self is logged with the generic function "WriteToLog". 
+A line in a testscript can look like: ExampleDef("birthdate:23-5-1977;search:<click>;")
+The list it sends to the "HandelTestScript" will look like: "birthdate:23-5-1977;search:<click>;"
+
 # Technical: Excel
 Excel is part of the total solution of the FTAS framework. With the Excel sheet a tester can create tests and export them to a txt file that can be used by Sikuli (with the framework). In VBA there are a bunch of modules, each module with its own specific function. 
 <TODO>
