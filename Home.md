@@ -64,9 +64,9 @@ The Sheet provides the user with a few things:
 * Creating Actionwords
 * Creating Objects with the actionwords
 * Creating functional testscripts
-* Exporting functional testscripts to Sikuli scripts
-* Providing predefined actions (right mouse click)
-* Providing FTAS ribbon
+* Exporting functional testscripts(Excel) to Sikuli scripts
+* Providing predefined actions (right mouse click in Excel)
+* Providing FTAS ribbon in Excel
 
 A tester can select a project. With selecting this project, all belonging actionwords are loaded into a dropdown menu in the A column. When an actionword is selected, the belonging objects are added to the sheet. 
 
