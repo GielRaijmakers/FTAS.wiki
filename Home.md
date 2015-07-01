@@ -15,7 +15,8 @@ And one script is for the project specific scripts (like handeling certain popup
 
 ## aut.sikuli
 In this script the "appication under test" scripts are made. 
-A function in this script will look like: 
+A function in this script will look like:
+ 
     def ExampleDef(list)
         begin
           wait('image.png',5)  
