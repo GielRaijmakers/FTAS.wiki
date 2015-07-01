@@ -4,7 +4,9 @@ This wiki will tell how FTAS is made and how to use it.
 
 
 # Technical: Sikuli
-Sikuli is made by another person/community. All about Sikuli can be found on: http://www.sikuli.org
+Sikuli is made by another person/community. All about Sikuli can be found on: http://sikulix.com
+The framework is made with Sikuli 1.1.0. 
+
 I do use Ruby in my scripts, so, all there is on Ruby: https://www.ruby-lang.org/en/
 <br>
 The scripts I made are split up in a few different technical parts. 
