@@ -33,8 +33,21 @@ A function in this script will look like:
     end
 
 The function first waits till a certain image is loaded on the screen (e.g. a label). If it is loaded, it sends a list to the generic function "HandelTestStep". The step it self is logged with the generic function "WriteToLog". 
-A line in a testscript can look like: ExampleDef("birthdate:23-5-1977;search:<click>;")
-The list it sends to the "HandelTestScript" will look like: "birthdate:23-5-1977;search:<click>;"
+A line in a testscript can look like: 
+
+     ExampleDef("birthdate:23-5-1977;search:<click>;")
+
+The list it sends to the "HandelTestScript" will look like: 
+
+     "birthdate:23-5-1977;search:<click>;"
+
+ExampleDef is an actionword. The objects birthdate will be filled in with "23-5-1977" (a type action). The object "search" will get a click event. (translates into Sikuli click("search.png") ).
+
+## generic.sikuli
+This script contains functions that arn't project specific. These are functions for handeling a testscript (there is an option to run prestored testscript, e.g. when a logon script is always the same). 
+Handeling the teststeps (clicking on an object, filling in some text, etc...). Making screenshots for testresults and logging steps. 
+
+
 
 # Technical: Excel
 Excel is part of the total solution of the FTAS framework. With the Excel sheet a tester can create tests and export them to a txt file that can be used by Sikuli (with the framework). In VBA there are a bunch of modules, each module with its own specific function. 
