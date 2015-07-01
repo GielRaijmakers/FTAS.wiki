@@ -36,7 +36,13 @@ The list it sends to the "HandelTestScript" will look like: "birthdate:23-5-1977
 
 # Technical: Excel
 Excel is part of the total solution of the FTAS framework. With the Excel sheet a tester can create tests and export them to a txt file that can be used by Sikuli (with the framework). In VBA there are a bunch of modules, each module with its own specific function. 
-<TODO>
+The Sheet provides the user with a few things: 
+* Creating Projects
+* Creating Actionwords
+* Creating Objects with the actionwords
+* Creating functional testscripts
+* Exporting functional testscripts to Sikuli scripts
+
 
 # Technical: accdb
 The database is used by the excelsheet to store the actionwords, projects and objects. 
